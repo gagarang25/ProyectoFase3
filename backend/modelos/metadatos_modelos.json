@@ -1,8 +1,8 @@
 {
-  "version_modelos": "model-v1.1.0",
-  "version_datos": "data-v1.0.0 (Actividad 6) + data-v1.1.0 (lote de producción)",
+  "version_modelos": "model-v1.2.0",
+  "version_datos": "data-v1.0.0 (Actividad 6) + data-v1.2.0 (lote de producción)",
   "sha256_datos": "677bab165d385a5720446e215ce8729e8715cb2e4caacd9ac833cc5cb40ba103",
-  "git_commit": "2a15467ba52b4f450d2124a23d81bd65c1de1d10",
+  "git_commit": "7113115658deb6e486496091c7d125d6f942f831",
   "corte_temporal": "2026-05-01",
   "entradas": [
     "tipo_cliente",
@@ -132,7 +132,7 @@
     ]
   },
   "eta": {
-    "algoritmo": "HistGradientBoostingRegressor (pérdida absoluta) + cuantiles 0.10 y 0.90 · reentrenado (CT, runbook RB-02)",
+    "algoritmo": "HistGradientBoostingRegressor (pérdida absoluta) + cuantiles 0.10 y 0.90 · reentrenado (CT, runbook RB-02) · reentrenado (CT, runbook RB-02)",
     "parametros": {
       "learning_rate": 0.05,
       "max_leaf_nodes": 15,
@@ -144,23 +144,23 @@
     ],
     "metricas_prueba": {
       "ordenes": 5792,
-      "mae_dias": 1.0398825966850829,
-      "cobertura_rango": 0.9652969613259669,
-      "dentro_1_dia": 0.773135359116022,
+      "mae_dias": 1.0410911602209945,
+      "cobertura_rango": 0.9331837016574586,
+      "dentro_1_dia": 0.7715814917127072,
       "mae_linea_base_sap": 1.7178867403314917,
-      "mejora_vs_sap": 0.39467336683417087,
-      "ancho_promedio_rango": 6.77917817679558
+      "mejora_vs_sap": 0.39396984924623113,
+      "ancho_promedio_rango": 6.012258287292818
     },
-    "desfase_rango_dias": 1,
+    "desfase_rango_dias": 0,
     "reentrenamiento": {
-      "corte": "2026-11-30",
+      "corte": "2026-12-21",
       "peso_reciente": 10.0,
-      "ordenes_entrenamiento": 29076,
-      "ordenes_produccion_usadas": 1803,
+      "ordenes_entrenamiento": 29888,
+      "ordenes_produccion_usadas": 2615,
       "motivos": [
-        "MAE reciente 1.46 > 1.3 (alerta A5 de la A8)",
-        "PSI dias_comprometidos = 0.38 > 0.25",
-        "86% de las órdenes con carga de planta fuera del rango de entrenamiento"
+        "MAE reciente 1.43 > 1.3 (alerta A5 de la A8)",
+        "PSI dias_comprometidos = 0.35 > 0.25",
+        "56% de las órdenes con carga de planta fuera del rango de entrenamiento"
       ]
     }
   },
@@ -196,14 +196,14 @@
     "joblib": "1.6.0"
   },
   "archivos": {
-    "eta_mediana.joblib": "51cfbfd47a723c42c14892c7c5901f5292da2ef9f4aa5f7a531929c80a582ce3",
-    "eta_rango_inferior.joblib": "9410e796a06408d7d7c611afec919471a564906ca201271e30dbcafb2f54024f",
-    "eta_rango_superior.joblib": "bf243df2efd2c9715f09b4ef98659e3fe64cc3e75dd91ebeef50b09f518e5452",
+    "eta_mediana.joblib": "231e1439f6bac9f1f6851876cd836a434ff8b19854fab36da40206ced93904ca",
+    "eta_rango_inferior.joblib": "5e1b2fd996f64b9e3890802a82e85f019bc6fdb09f6770df24a7c14573a6b802",
+    "eta_rango_superior.joblib": "e8689f4c816f5cd1a346416fdc2d9b666b58a9db1f2f6a2c2239e6c8f8a0cb02",
     "riesgo_retraso.joblib": "2d8d476c804e7a520a2eb103a8f4cdbd5d3217d9e3ca22ab8cd7bd1fc39be5ac"
   },
-  "sha256_datos_lote": "f72cc985360b51ca61eed18f57146c3e1330d1753879d64a352aa1c4355ce908",
-  "fecha_entrenamiento_utc": "2026-11-23T23:38:47+00:00",
-  "modelo_anterior": "model-v1.0.0",
+  "sha256_datos_lote": "c5c96607550c03ff00e8b5b3f19e0e763185106eebd5da7925996073d8a0e9e5",
+  "fecha_entrenamiento_utc": "2026-12-21T21:44:53+00:00",
+  "modelo_anterior": "model-v1.1.0",
   "evaluaciones": {
     "prueba_historica": {
       "archivo": "datos/entregas/entregas_cab.csv",
@@ -213,18 +213,18 @@
       "nota": "periodo incluido en el reentrenamiento: verifica que el modelo no 'olvide'"
     },
     "validacion_reciente": {
-      "archivo": "datos/entregas/lotes/entregas_produccion_drift_planta_hasta_2026-11-30.csv",
+      "archivo": "datos/entregas/lotes/entregas_produccion_drift_planta_hasta_2026-12-21.csv",
       "columna": "fecha_entrega_real",
-      "desde": "2026-11-24",
-      "hasta": "2026-11-30",
+      "desde": "2026-12-15",
+      "hasta": "2026-12-21",
       "principal_eta": true,
       "principal_riesgo": false,
       "nivel": "aviso",
       "metricas_eta": {
-        "mae_dias": 1.3735849056603773,
-        "cobertura_rango": 0.8867924528301887
+        "mae_dias": 1.30859375,
+        "cobertura_rango": 0.875
       },
-      "mae_modelo_anterior": 1.5207547169811322,
+      "mae_modelo_anterior": 1.3671875,
       "nota": "última semana entregada: ningún modelo la vio al entrenar"
     }
   }
