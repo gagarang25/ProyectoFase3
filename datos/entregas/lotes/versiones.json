@@ -16,7 +16,23 @@
       "generador": "monitoreo/src/monitoreo_semanal.py::produccion (semilla 42, continuación de data-v1.0.0)",
       "creado_utc": "2026-11-23T23:38:32+00:00",
       "git_commit": "2a15467ba52b4f450d2124a23d81bd65c1de1d10"
+    },
+    "entregas_produccion_drift_planta_hasta_2026-12-28.csv": {
+      "version": "data-v1.2.0",
+      "filas": 3053,
+      "columnas": 30,
+      "periodo_pedido": [
+        "2026-10-01",
+        "2026-12-27"
+      ],
+      "entregadas_hasta": "2026-12-28",
+      "escenario": "drift_planta",
+      "tasa_retraso": 0.3184,
+      "sha256": "4c90ec3d90a8115984b8374268aa52259880ca8c35eef50d01ef2eb31efdd779",
+      "generador": "monitoreo/src/monitoreo_semanal.py::produccion (semilla 42, continuación de data-v1.0.0)",
+      "creado_utc": "2026-12-28T23:27:14+00:00",
+      "git_commit": "7113115658deb6e486496091c7d125d6f942f831"
     }
   },
-  "version": "data-v1.1.0"
+  "version": "data-v1.2.0"
 }
