@@ -20,5 +20,27 @@
     "git_commit": "2a15467ba52b4f450d2124a23d81bd65c1de1d10",
     "ejecucion": "https://github.com/gagarang25/ProyectoFase3/actions/runs/45290456231",
     "fecha_utc": "2026-11-23T23:38:47+00:00"
+  },
+  {
+    "version": "model-v1.2.0",
+    "reemplaza_a": "model-v1.1.0",
+    "estado": "candidato (PR pendiente)",
+    "corte": "2026-12-28",
+    "datos": "data-v1.2.0",
+    "motivos": [
+      "MAE reciente 1.50 > 1.3 (alerta A5 de la A8)",
+      "PSI dias_comprometidos = 0.39 > 0.25",
+      "69% de las órdenes con carga de planta fuera del rango de entrenamiento"
+    ],
+    "mae_reciente": 1.5055,
+    "mae_anterior": 1.6813,
+    "desfase_rango_dias": 1,
+    "version_champion": "model-v1.1.0",
+    "version_candidata": "model-v1.2.0",
+    "version_datos": "data-v1.2.0",
+    "sha256_lote": "4c90ec3d90a8115984b8374268aa52259880ca8c35eef50d01ef2eb31efdd779",
+    "git_commit": "7113115658deb6e486496091c7d125d6f942f831",
+    "ejecucion": "https://github.com/gagarang25/ProyectoFase3/actions/runs/52408151889",
+    "fecha_utc": "2026-12-28T23:27:36+00:00"
   }
 ]
